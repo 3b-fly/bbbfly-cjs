@@ -27,7 +27,7 @@ bbbfly.renderer._updateHTMLOverflow = function(node,overflowX,overflowY){
   if(!(node instanceof HTMLElement)){return;}
   if(!Object.includes(bbbfly.Renderer.overflow,overflowX)){return;}
   if(!Object.includes(bbbfly.Renderer.overflow,overflowY)){return;}
-
+  
   node.style.overflow = '';
   node.style.overflowX = overflowX;
   node.style.overflowY = overflowY;

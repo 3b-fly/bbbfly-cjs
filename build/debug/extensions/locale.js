@@ -474,7 +474,7 @@ bbbfly.locale.GetLocalRules = function(lang){
 
   var noneLangId = bbbfly.locale.id.none;
   if(Object.isObject(defs[noneLangId])){return defs[noneLangId];}
-
+  
   var defLangId = bbbfly.locale.id.default;
   if(Object.isObject(defs[defLangId])){return defs[defLangId];}
 
@@ -646,7 +646,7 @@ bbbfly.locale.ValidateAddress = function(text,lang,type){
       }
     }
   }
-
+  
   return false;
 };
 bbbfly.locale.Lang = function(lang,region){
